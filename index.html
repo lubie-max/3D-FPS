@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arena FPS - 1v1 Bot</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="gameCanvas"></canvas>
+    <div id="hud">
+      <div class="row">
+        <span>Level: <strong id="level">1</strong></span>
+        <span>Armor: <strong id="armor">0</strong></span>
+        <span>Weapon: <strong id="weaponName">Ranger</strong></span>
+      </div>
+      <div class="row">
+        <span>Player HP: <strong id="playerHp">100</strong></span>
+        <span>Enemies: <strong id="enemyHp">1 | 100</strong></span>
+        <span>Ammo: <strong id="ammo">24</strong></span>
+        <button id="soundBtn" type="button">Sound: ON</button>
+      </div>
+      <div class="row">
+        <span id="status">Click Start Game to begin.</span>
+      </div>
+    </div>
+    <div id="crosshair">+</div>
+    <div id="instructions">
+      <h1>Arena FPS</h1>
+      <p>Arrow keys: move + turn | Left click/Space: shoot | R: reload | M: mute</p>
+      <p>Defeat the bot in a simple 1v1 arena fight.</p>
+      <button id="startBtn">Start Game</button>
+    </div>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
